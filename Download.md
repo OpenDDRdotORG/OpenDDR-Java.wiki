@@ -1,7 +1,9 @@
 Download OpenDDR-Simple-API, libraries, source code and resources:  
- [Latest (v1.0.0.2) (January)](http://openddr.org/download/OpenDDR-1.0.0.2.zip)
+ [Latest (v1.0.0.3) (February)](http://openddr.org/download/OpenDDR-1.0.0.3.zip)
 
 Previous versions:  
+ [v1.0.0.2 (January)](http://openddr.org/download/OpenDDR-1.0.0.2.zip)
+
  [v1.0.0.1 (December)](http://openddr.org/download/OpenDDR-1.0.0.1.zip)
 
  [v1.0.0.0 (November)](http://openddr.org/download/OpenDDR-1.0.0.0.zip)
