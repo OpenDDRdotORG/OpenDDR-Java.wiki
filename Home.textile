@@ -2,5 +2,5 @@ Welcome to the "OpenDDR":http://openddr.org - Java wiki!
 
 Official Project Web Site available at "http://openddr.org":http://openddr.org
 
-* "Download":https://github.com/OpenDDR-org/OpenDDR-Java/wiki/Download
-* "How to access OpenDDR resources using Java APIs":https://github.com/OpenDDR-org/OpenDDR-Java/wiki/WebApp-Integration
+* "Download":https://github.com/OpenDDRdotORG/OpenDDR-Java/wiki/Download
+* "How to access OpenDDR resources using Java APIs":https://github.com/OpenDDRdotORG/OpenDDR-Java/wiki/WebApp-Integration
