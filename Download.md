@@ -1,7 +1,9 @@
 Download OpenDDR-Simple-API, libraries, source code and resources:  
- [Latest (v1.0.0.19) (June 2013)](http://www.openddr.org/download/OpenDDR-Java-1.0.0.19.zip)
+ [Latest (v1.0.0.20) (July 2013)](http://www.openddr.org/download/OpenDDR-Java-1.0.0.20.zip)
 
 Previous versions:  
+ [v1.0.0.19 (June 2013)](http://www.openddr.org/download/OpenDDR-Java-1.0.0.19.zip)
+
  [v1.0.0.18 (May 2013)](http://www.openddr.org/download/OpenDDR-Java-1.0.0.18.zip)
 
  [v1.0.0.17 (April 2013)](http://www.openddr.org/download/OpenDDR-Java-1.0.0.17.zip)
