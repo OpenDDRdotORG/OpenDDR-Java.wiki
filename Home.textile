@@ -1,4 +1,4 @@
-*See newer site:* https://github.com/OpenDDRmobi/openddr-java
+*See newer site:* "https://github.com/OpenDDRmobi/openddr-java":https://github.com/OpenDDRmobi/openddr-java
 
 ***
 
